@@ -1,32 +1,32 @@
 ```
-|         Method | CollectionSize |            Mean |  Ratio |
-|--------------- |--------------- |----------------:|-------:|
-|         Direct |              1 |        359.5 ns |   1.00 |
-|     FastMember |              1 |        508.8 ns |   1.41 |
-| FastReflection |              1 |        604.4 ns |   1.67 |
-|     Reflection |              1 |      1,259.2 ns |   3.47 |
-|   OpenDelegate |              1 |      6,922.7 ns |  19.11 |
-|         Lambda |              1 |    171,268.1 ns | 475.20 |
-|                |                |                 |        |
-|         Direct |           1000 |     48,130.2 ns |   1.00 |
-| FastReflection |           1000 |     52,857.6 ns |   1.10 |
-|   OpenDelegate |           1000 |     64,683.5 ns |   1.35 |
-|     FastMember |           1000 |    100,133.3 ns |   2.09 |
-|         Lambda |           1000 |    225,502.5 ns |   4.70 |
-|     Reflection |           1000 |    284,295.6 ns |   5.91 |
-|                |                |                 |        |
-|         Direct |          10000 |    590,686.8 ns |   1.00 |
-| FastReflection |          10000 |    614,698.8 ns |   1.04 |
-|   OpenDelegate |          10000 |    666,370.5 ns |   1.13 |
-|         Lambda |          10000 |    777,017.0 ns |   1.31 |
-|     FastMember |          10000 |  1,105,153.1 ns |   1.87 |
-|     Reflection |          10000 |  2,947,390.5 ns |   4.98 |
-|                |                |                 |        |
-|         Direct |         100000 | 18,090,513.1 ns |   1.00 |
-| FastReflection |         100000 | 18,313,359.1 ns |   1.02 |
-|   OpenDelegate |         100000 | 18,633,680.1 ns |   1.03 |
-|         Lambda |         100000 | 19,709,929.1 ns |   1.09 |
-|     FastMember |         100000 | 22,639,899.2 ns |   1.26 |
-|     Reflection |         100000 | 40,795,098.0 ns |   2.27 |
+         Method | CollectionSize |               Mean |  Ratio 
+--------------- |--------------- |--------------------|-------
+         Direct |              1 |           364.1 ns |   1.00 
+     FastMember |              1 |           492.0 ns |   1.35 
+ FastReflection |              1 |           635.7 ns |   1.75 
+     Reflection |              1 |         1,285.9 ns |   3.53 
+   OpenDelegate |              1 |         7,592.9 ns |  20.85 
+         Lambda |              1 |       251,733.8 ns | 691.37 
+                |                |                    |        
+         Direct |          10000 |       635,143.0 ns |   1.00 
+ FastReflection |          10000 |       663,223.9 ns |   1.05 
+   OpenDelegate |          10000 |       731,227.5 ns |   1.15 
+         Lambda |          10000 |       972,990.1 ns |   1.53 
+     FastMember |          10000 |     1,238,124.4 ns |   1.95 
+     Reflection |          10000 |     3,036,873.3 ns |   4.78 
+                |                |                    |        
+ FastReflection |         100000 |    19,258,991.4 ns |   0.97 
+   OpenDelegate |         100000 |    19,576,809.8 ns |   0.98 
+         Direct |         100000 |    19,755,130.6 ns |   1.00 
+         Lambda |         100000 |    21,739,238.4 ns |   1.10 
+     FastMember |         100000 |    24,704,800.9 ns |   1.25 
+     Reflection |         100000 |    44,202,691.4 ns |   2.24 
+                |                |                    |        
+         Lambda |       10000000 | 1,861,172,682.9 ns |   0.96 
+ FastReflection |       10000000 | 1,873,096,271.6 ns |   0.96 
+         Direct |       10000000 | 1,908,372,344.4 ns |   1.00 
+   OpenDelegate |       10000000 | 1,920,566,218.2 ns |   0.99 
+     FastMember |       10000000 | 2,329,779,574.4 ns |   1.20 
+     Reflection |       10000000 | 4,229,529,278.8 ns |   2.17 
 
 ```
